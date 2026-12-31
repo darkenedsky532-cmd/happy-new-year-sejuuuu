@@ -1,0 +1,6 @@
+{
+  "name": "Another Chapter We Didn't Plan",
+  "description": "An interactive New Year 2027 universe made by Rishu for Sejuu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

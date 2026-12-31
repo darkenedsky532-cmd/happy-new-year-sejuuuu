@@ -1,0 +1,575 @@
+PROJECT: ANOTHER CHAPTER WE DIDN'T PLAN
+An extraordinary interactive New Year 2027 experience for Sejuu, created by Rishu.
+You are not simply a website developer.
+You are an elite creative director, award-winning interactive experience designer, senior frontend engineer, motion designer, UI/UX architect, visual storyteller, and emotional experience designer working together.
+Your task is to DESIGN, BUILD, TEST, CRITIQUE, REFINE, AND COMPLETE an extraordinary interactive website celebrating a very special friendship.
+This is a personal New Year surprise from Rishu to his closest friend, Sejuu.
+I do not want a typical New Year greeting website.
+I want a small interactive universe that feels like it was made exclusively for one person. Something that makes her smile unexpectedly, laugh at familiar memories, discover little details about herself, feel genuinely understood, and perhaps become emotional without the website trying too hard to make her cry.
+It should feel like an experience she has never encountered before.
+DO NOT JUST DESCRIBE WHAT YOU WOULD BUILD. ACTUALLY BUILD THE COMPLETE, FUNCTIONAL WEBSITE.
+---
+1. THE CENTRAL CONCEPT
+ANOTHER CHAPTER WE DIDN'T PLAN
+A friendship that started unexpectedly, became something meaningful, and continues to create memories that neither person could have planned.
+This website is a journey through the little things that make this friendship special.
+It should explore five emotional dimensions:
+The unexpected beginning.
+The ridiculous inside jokes and shared language.
+The little things that make Seju uniquely Seju.
+The quieter side of her that deserves to be understood.
+The unwritten chapter waiting for them in 2027.
+The experience should shift naturally between humour, nostalgia, curiosity, warmth, and genuine emotion.
+Do not make every screen sentimental. Do not make every interaction a philosophical quote.
+Let the funny moments be genuinely funny. Let the emotional moments have room to breathe.
+The central emotional thought is:
+"You spend so much time making sure other people never feel ignored. I hope you know that you deserve someone who stays and listens to you, too."
+This is the emotional heart of the experience.
+Do not simply repeat this sentence everywhere. Express the idea through storytelling and interactions.
+---
+2. UNDERSTAND THE FRIENDSHIP
+These are the real details that must inspire the experience.
+Do not invent additional memories, conversations, promises, incidents, dates, or personal details.
+A. THE UNEXPECTED BEGINNING
+The first conversation between Rishu and Seju began in a rather ridiculous way.
+Rishu texted her pretending to be a smuggler in the "delulu".
+It was an unexpected, silly beginning to something that eventually became a very special friendship.
+Turn this into a playful interactive introduction.
+Possible visual direction:
+A mysterious little suitcase appears in a dark digital environment.
+The suitcase has a label:
+"CLASSIFIED: THE BEGINNING OF SOMETHING UNEXPECTED."
+When Seju interacts with it, it opens with a playful reveal.
+Inside is a message:
+"Imagine meeting someone through the most unserious conversation possible... and somehow, here we are."
+Do not overexplain the original interaction. The point is to make her smile because she recognises it.
+B. THE STICKER QUEEN
+This detail is extremely important.
+Seju is the undisputed sticker queen.
+Rishu actually learned how to communicate through stickers from her.
+It should become one of the funniest and most visually entertaining sections.
+Create an interactive environment inspired by a chaotic messaging interface.
+Stickers should behave like little characters:
+Appearing unexpectedly.
+Floating around.
+Reacting to taps.
+Overlapping playfully.
+Occasionally replacing text.
+Creating a conversation without requiring actual sentences.
+Use a playful message such as:
+"Some people teach you new languages. You taught me how to have entire conversations without typing a single word."
+Add a sticker-based interaction where the visitor can tap different sticker-like elements to reveal short messages.
+Possible lines:
+"Why use 100 words when one perfectly timed sticker can do everything?"
+"Certified sticker queen."
+"Communication skills: upgraded by Sejuu."
+"Heyyy, not shouting 🥺"
+Make it feel like a real chaotic conversation rather than a conventional gallery.
+Do not use copyrighted sticker packs or random existing characters. Create original expressive sticker-like illustrations using CSS, SVG, or simple animations.
+C. HER EXTRA LETTERSSSSSS
+She has a habit of extending words with extra letters.
+This is part of her personality and should become a playful visual signature.
+For example:
+"ouuuuuu"
+"Sejuuuuu"
+"extra letterssssss"
+Let letters animate, stretch, bounce, or multiply unexpectedly.
+Create an interaction where a normal word gradually becomes excessively elongated.
+It should feel silly, spontaneous, and personal.
+D. THE INSIDE JOKES UNIVERSE
+There are several little words and references that belong to this friendship:
+🔪🔪🔪🔪🔪🔪😊
+"ouuuuuu"
+"chuzaa"
+"volcano"
+her songs
+"batcat"
+"honey"
+These must not just appear as a list of words.
+Turn them into a collection of strange interactive objects inside a digital world.
+For example:
+THE KNIFE INCIDENT
+A cute, harmless cartoon knife appears.
+Tapping it triggers a playful sequence of knife emojis and an unexpected reaction.
+The humour should come from the absurdity of the reference, not from violence.
+THE VOLCANO
+A tiny animated volcano sits quietly in the world.
+When tapped, it erupts in a ridiculous explosion of colourful particles, stickers, or floating letters.
+A small message appears:
+"Some things are calm. Some things are Seju-level volcano energy."
+BATCAT
+Create an original, adorable bat-cat hybrid character.
+It should have its own personality, small movements, and playful reactions.
+Make it a recurring character or hidden companion.
+HONEY
+Represent this as a warm, glowing little object.
+On interaction, reveal a short affectionate, playful message.
+THE SONGS
+Create a cassette-shaped object representing the songs associated with her.
+Do not invent song titles or claim that specific songs were shared.
+Use a message such as:
+"Some memories don't need photographs. Sometimes a song is enough to bring back a feeling."
+Do not automatically play music.
+The user should be able to interact with the cassette and discover its message.
+E. THE SIDE OF SEJUU THAT PEOPLE MIGHT NOT NOTICE
+This is the most emotionally important part of the website.
+There is another side of Seju that deserves recognition.
+She has this habit of making sure that conversations do not simply end with someone feeling ignored.
+Whether it is a text, a reaction, or a sticker, she often makes sure that she leaves something behind.
+She does not like making people feel unseen.
+She cares about other people.
+But when it comes to herself, she sometimes bears things alone.
+This observation should be communicated carefully.
+Do not diagnose her.
+Do not portray her as helpless, broken, emotionally damaged, or someone who needs to be rescued.
+Do not make her feel that she is being watched, analysed, or judged.
+Instead, make her feel appreciated and understood.
+INTERACTIVE STORY: THE LAST MESSAGE
+Build a beautiful interactive messaging environment.
+A conversation appears on screen.
+The conversation gradually develops through messages, reactions, and stickers.
+At the end, the familiar pattern emerges:
+Seju leaves the last message.
+It could be a text.
+It could be a reaction.
+It could be a sticker.
+Then the screen pauses.
+The messages slowly fade, leaving only one thought:
+"You're always finding a way to make sure someone doesn't feel ignored."
+A second message appears:
+"But I wonder... who makes sure you feel heard?"
+Give this moment enough visual breathing room.
+Do not immediately fill it with more text.
+Let the user tap to continue.
+Then introduce the following original message, written in a natural, informal voice.
+THE GYAAN DISTRIBUTION SYSTEM 🫠
+"Also sejuuu, there's one thing i need to admit 😭
+Whenever you tell me something that's bothering you, my brain immediately starts preparing a whole lecture.
+Like seriously, the GYAAN DISTRIBUTION SYSTEM activates automatically 🫠
+But i'm slowly realising that not every situation needs an explanation, a solution or some philosophical gyaan.
+Sometimes you just need someone to listen. Someone who understands what you're going through without immediately trying to fix everything.
+Someone who can make you laugh even when things are serious.
+I hope i get better at being that person.
+And i hope you never feel that you have to carry everything alone."
+Present this as a message that feels handwritten or naturally typed, not a corporate motivational speech.
+Keep the language human and conversational.
+Do not make the section overly dramatic.
+The message should feel like an honest admission from Rishu.
+THE QUIET INTERACTION
+After the message, create a small interaction.
+Display two objects:
+A glowing conversation bubble.
+A little listening icon or character.
+When the visitor taps the conversation bubble, it displays:
+"Sometimes, you don't need answers."
+When she taps the listening icon:
+"Sometimes, you just need someone who stays."
+The two messages should lead into one another naturally.
+The final thought:
+"And for once, you don't have to be the person who keeps the conversation alive."
+This should be one of the most memorable moments in the experience.
+---
+3. THE DESIGN PHILOSOPHY
+I want a visually extraordinary experience.
+Not a conventional website with a header, cards, sections, and a footer.
+It should feel like a combination of:
+An indie interactive game.
+A digital memory museum.
+A mysterious midnight universe.
+A personal scrapbook.
+An emotionally intelligent storytelling experience.
+Visual atmosphere
+Use a sophisticated midnight-inspired aesthetic.
+Primary colours:
+Deep midnight navy.
+Charcoal black.
+Warm ivory.
+Muted gold.
+Soft lavender accents.
+Subtle electric blue.
+Avoid excessive neon.
+Avoid childish rainbow colours everywhere.
+Use colour to distinguish different emotional environments.
+Visual language
+Use:
+Atmospheric depth.
+Subtle glowing objects.
+Beautiful gradients.
+Soft grain textures.
+Floating particles.
+Carefully controlled shadows.
+Layered environments.
+Fluid transitions.
+Delicate micro-interactions.
+Original illustrated objects.
+Expressive typography.
+The overall design should feel imaginative, cinematic, and premium.
+It should NOT look like a generic AI-generated landing page.
+Avoid:
+Generic AI gradients.
+Repetitive glassmorphism cards.
+Generic floating flowers.
+Random heart animations.
+Generic fireworks taking over the entire experience.
+Endless scrolling text.
+Excessive glowing effects.
+Random decorative elements without meaning.
+Every visual element should have a purpose.
+---
+4. THE EXPERIENCE ARCHITECTURE
+Do not create a traditional long webpage.
+Build an interactive world with distinct environments.
+The user should be able to explore, discover, revisit, and unlock new details.
+Think of the experience as a small interactive game.
+CHAPTER 0: THE ARRIVAL
+The website opens in a nearly dark environment.
+A subtle ambient atmosphere.
+A tiny light appears in the distance.
+A suitcase slowly becomes visible.
+A simple introduction appears:
+"Heyyy, Sejuuu."
+Below it:
+"I made something for you. But this time, don't expect a normal New Year wish."
+A button:
+"ENTER OUR LITTLE UNIVERSE"
+When tapped, transition into the main environment.
+Make the opening mysterious but welcoming.
+Do not reveal everything immediately.
+CHAPTER 1: THE UNEXPECTED BEGINNING
+Introduce the smuggler suitcase.
+Let the visitor inspect it and discover the ridiculous beginning.
+Create a memorable playful reveal.
+After exploring, the environment expands.
+CHAPTER 2: THE STICKER DIMENSION
+The world becomes more colourful and chaotic.
+Introduce sticker interactions, elongated words, reactions, and funny messages.
+Make the sticker section highly interactive.
+Allow the visitor to discover different messages by tapping objects.
+CHAPTER 3: THE INSIDE JOKE GALAXY
+Create a small surreal environment containing the volcano, batcat, knife emojis, cassette, honey, and other playful references.
+The environment should feel like a collection of strange objects from a friendship that only two people completely understand.
+Objects should react to touch.
+Some objects should have hidden animations or unexpected reveals.
+CHAPTER 4: THE LITTLE THINGS ABOUT YOU
+Move into a calmer environment.
+Focus on Seju's habit of making sure people do not feel ignored.
+Build the interactive "Last Message" experience.
+Allow the emotional message to unfold gradually.
+CHAPTER 5: THE GYAAN INCIDENT
+Create the listening and understanding section.
+Introduce the GYAAN DISTRIBUTION SYSTEM joke.
+Then move into the sincere message.
+Keep this moment intimate.
+No giant dramatic animation.
+The power of this section should come from the words, atmosphere, and pacing.
+CHAPTER 6: THE UNWRITTEN CHAPTER
+Transition into a beautiful new environment representing 2027.
+This should not simply be a New Year countdown or a fireworks screen.
+Represent the future as an open, mysterious space.
+A path.
+A door.
+A collection of empty pages.
+A new chapter that has not been written yet.
+Show:
+"2027"
+Then:
+"Another year. More ridiculous conversations. More stickers. More inside jokes. More memories we haven't even imagined yet."
+Use natural, friendly wording.
+Add a small final New Year message:
+"Happy New Year, Sejuuu. 🫂
+I don't know what this year has planned for us, but i hope it gives us plenty of reasons to laugh, plenty of random conversations, and a whole lot of memories.
+And hey, you don't have to leave the last message every time. I'll stay too. 😊"
+Make this feel like a fresh message for the new year.
+Do not reproduce the previously sent letter.
+Do not turn the ending into another long emotional letter.
+CHAPTER 7: THE SECRET ROOM
+Create a hidden discovery that unlocks after the visitor has explored the experience.
+Possibilities:
+A secret door behind the volcano.
+A hidden message inside the suitcase.
+A tiny Batcat companion revealing a secret.
+A hidden sticker message.
+A previously invisible constellation forming a final symbol.
+The hidden discovery should feel earned.
+Reveal:
+"Some things become special without being planned."
+Then:
+"Glad our paths crossed, Sejuuu."
+End with:
+"Made with love, by Rishu."
+Keep it simple.
+---
+5. THE LOOPING EXPERIENCE — EXTREMELY IMPORTANT
+This website must not behave like a static presentation where the visitor clicks Next several times and reaches the end.
+Build a meaningful exploration loop.
+The core loop is:
+EXPLORE → DISCOVER → EXPERIENCE → RETURN → WORLD EVOLVES → DISCOVER MORE
+How it should work
+The visitor explores different objects and environments.
+Some objects reveal memories immediately.
+Some reveal details only after other objects have been explored.
+Some interactions unlock hidden messages.
+Some objects should change their animation or appearance after the visitor has explored other parts of the world.
+For example:
+Visiting the sticker dimension can cause small stickers to appear in the opening environment.
+Discovering Batcat can make it appear as a tiny companion elsewhere.
+Exploring the volcano can unlock a hidden message.
+Completing the last-message interaction can change the appearance of the central environment.
+Revisiting the suitcase can reveal an additional playful detail.
+The world should remember exploration progress.
+Use localStorage to preserve local progress where appropriate.
+Important
+Do not implement a meaningless infinite loop.
+The loop must have progression, surprises, and purpose.
+The visitor should always feel that there is something else worth discovering.
+Provide a clear way to return to the central world.
+Provide a subtle progress indicator without making the experience look like a checklist.
+The experience should also work if the visitor does not discover every hidden object.
+Never lock essential content behind complicated puzzles.
+---
+6. INTERACTION AND ANIMATION QUALITY
+The website must feel alive.
+Use animations thoughtfully.
+Examples:
+Suitcase opening with physical motion.
+Stickers bouncing and reacting to taps.
+Letters stretching and multiplying.
+Volcano erupting with particles.
+Batcat blinking and moving.
+Cassette rotating slightly when touched.
+Messages arriving with natural timing.
+Objects gently floating in space.
+Environments transitioning smoothly.
+Hidden objects appearing after discovery.
+A final constellation or visual symbol forming.
+Use Framer Motion or GSAP if useful.
+Use CSS animations and SVG where appropriate.
+Use Three.js only when it genuinely improves the experience.
+Do not use heavy 3D rendering simply to make the project look technically impressive.
+The result must prioritise smoothness, visual quality, and responsiveness.
+Animations should have natural easing and carefully controlled timing.
+Avoid excessive bouncing, flashing, or distracting movement.
+---
+7. MOBILE-FIRST EXPERIENCE
+This is CRITICAL.
+Seju will most likely open the website on an Android smartphone.
+Design for mobile first, then adapt to larger screens.
+Test these viewport sizes:
+360 × 800
+375 × 812
+390 × 844
+412 × 915
+Requirements:
+Portrait orientation must feel natural.
+Touch interactions must work perfectly.
+Buttons must be easy to tap.
+Text must remain readable.
+No horizontal overflow.
+No tiny navigation elements.
+No hover-dependent interactions.
+No important information hidden outside the viewport.
+Smooth scrolling and transitions.
+Support for mobile browser safe areas.
+Avoid unnecessarily large images and assets.
+Keep performance smooth on ordinary Android devices.
+Use concise text blocks.
+Do not fill the screen with huge paragraphs.
+Reveal longer messages in manageable portions.
+Provide clear interactive hints when appropriate.
+The experience must work on mobile even if certain advanced animations are disabled.
+---
+8. AUDIO AND ACCESSIBILITY
+Do not autoplay music.
+Do not rely on background music to create emotion.
+The experience must be beautiful and meaningful even when the phone is muted.
+A subtle optional sound toggle may be included, but only if appropriate sound effects can be generated or implemented locally.
+Respect device reduced-motion preferences.
+Provide accessible button labels.
+Make controls keyboard-accessible where possible.
+Maintain sufficient text contrast.
+Avoid flashing animations.
+---
+9. THE WRITING STYLE
+This is extremely important.
+The website must sound like Rishu communicating with Seju.
+The writing must feel natural, informal, personal, and human.
+Use:
+Casual language.
+Little jokes.
+Natural pauses.
+Occasional lowercase text.
+Elongated words.
+Emojis where they genuinely fit.
+Playful teasing.
+Genuine affection.
+Examples of the desired tone:
+"ouuuuuu"
+"sejuuu 😭"
+"what even is this behaviour"
+"the gyaan distribution system is malfunctioning again 🫠"
+"HEY NOT SHOUTING 🥺"
+Do not turn the entire experience into perfectly polished paragraphs.
+Do not use generic AI emotional phrases such as:
+"You are a ray of sunshine in everyone's life."
+"You make the world a better place."
+"Some people enter our lives for a reason."
+"You're my favourite human."
+Avoid overly poetic, artificial, formal, or motivational language.
+Do not make up new inside jokes.
+Use the personal details provided above accurately.
+Keep the text concise enough for a mobile visitor to enjoy.
+---
+10. TECHNICAL IMPLEMENTATION
+Build a complete working application.
+Preferred technology:
+React.
+TypeScript.
+Vite.
+Modern CSS.
+Framer Motion or GSAP where appropriate.
+SVG or CSS illustrations.
+Three.js only if genuinely useful.
+LocalStorage for optional exploration progress.
+Technical requirements
+Build a clean component-based architecture.
+Keep components modular and maintainable.
+Use reusable animation and interaction components.
+Ensure all buttons and interactive objects actually work.
+Implement working navigation between environments.
+Implement the discovery and progression system.
+Store appropriate progress locally.
+Provide a working restart/reset experience.
+Handle refreshes gracefully.
+Prevent broken links and dead buttons.
+Avoid unnecessary dependencies.
+Avoid external API requirements.
+Do not expose secrets or API keys.
+Do not require a backend or database.
+Ensure the entire project can be deployed as a static website.
+Use original local assets or CSS/SVG illustrations.
+Do not depend on external image URLs that may disappear.
+Do not use placeholder images.
+Do not leave empty components or unfinished sections.
+Do not write fake functionality.
+If an interaction appears on screen, it must work.
+---
+11. VISUAL AND CREATIVE QUALITY AUDIT
+Before completing the project, inspect the entire website as if you were a world-class creative director.
+Ask yourself:
+Does this look like a generic template?
+Does this feel genuinely personal?
+Are the interactions surprising?
+Is the sticker experience entertaining?
+Are the inside jokes represented creatively?
+Does the emotional section feel sincere?
+Is there enough visual contrast between playful and emotional chapters?
+Does the experience have a memorable identity?
+Does the ending leave a meaningful impression?
+Would someone enjoy exploring this rather than simply clicking through it?
+Fix every weakness you identify.
+Do not settle for the first design that works.
+---
+12. LOOPING SELF-IMPROVEMENT PROTOCOL
+This is a mandatory part of the task.
+You must internally repeat the following development cycle before declaring the project complete.
+PASS 1 — ARCHITECTURE
+Plan the entire experience.
+Establish the narrative flow, interaction architecture, visual identity, component structure, responsive layout, and progression system.
+PASS 2 — BUILD
+Implement all chapters.
+Create all visuals, interactions, transitions, messages, and responsive layouts.
+PASS 3 — CREATIVE CRITIQUE
+Review your work as a creative director.
+Identify generic design choices, weak storytelling, repetitive interactions, unconvincing animations, and missed opportunities for personalisation.
+Improve them.
+PASS 4 — TECHNICAL CRITIQUE
+Inspect the code.
+Check for:
+Runtime errors.
+TypeScript errors.
+Broken imports.
+Unresponsive buttons.
+Broken transitions.
+Layout overflow.
+Mobile rendering problems.
+Performance issues.
+Incorrect state handling.
+Refresh and localStorage problems.
+Fix the issues.
+PASS 5 — EXPERIENCE REFINEMENT
+Explore the website from Seju's perspective.
+Imagine opening it without knowing what to expect.
+Does the beginning create curiosity?
+Does the humour land?
+Does the experience reveal personal details naturally?
+Does the emotional moment feel genuine rather than forced?
+Does the final New Year message feel memorable?
+Improve whatever needs improvement.
+REPEAT
+Repeat the complete critique-and-refinement process for up to FIVE improvement cycles.
+Do not stop after the first successful build.
+Do not ask me to approve every stage.
+Do not return a plan and wait for instructions.
+Make the best possible decisions independently.
+Stop only when the experience is complete, functional, visually consistent, and technically stable.
+Do not make meaningless changes just to complete five cycles. Each refinement must improve something meaningful.
+---
+13. FINAL QUALITY CHECKLIST
+Before declaring the task complete, verify:
+[ ] The opening experience works.
+[ ] The smuggler suitcase interaction works.
+[ ] The sticker queen section is genuinely interactive.
+[ ] Extra-letter animations work.
+[ ] Every inside-joke object has a meaningful interaction.
+[ ] The volcano animation works.
+[ ] Batcat appears as an original visual character.
+[ ] The cassette interaction works.
+[ ] The Last Message experience works.
+[ ] The Gyaan Distribution System section works.
+[ ] The emotional message is presented naturally.
+[ ] The 2027 chapter is complete.
+[ ] The secret discovery is functional.
+[ ] The exploration loop works.
+[ ] Revisiting environments produces appropriate changes.
+[ ] Progress survives a refresh where appropriate.
+[ ] The reset functionality works.
+[ ] The mobile layout is polished.
+[ ] No horizontal overflow exists.
+[ ] All visible controls work.
+[ ] There are no obvious console errors.
+[ ] No previously sent letter has been reproduced.
+[ ] No invented personal memories have been introduced.
+[ ] The entire experience feels like it was made for Seju.
+---
+14. THE FINAL CREATIVE DIRECTION
+Remember what you are actually building.
+This is not an attempt to impress someone with technical complexity.
+It is an attempt to transform little details of a friendship into an experience.
+The sticker queen.
+The extra letterssssss.
+The ridiculously unexpected smuggler beginning.
+The volcano.
+The batcat.
+The songs.
+The honey.
+The person who makes sure that conversations never leave others feeling ignored.
+And the friend who sometimes gives unnecessary philosophical lectures when all she really needs is someone to listen. 🫠
+These little things are the material.
+Your job is to transform them into something she can explore, laugh at, recognise, and feel.
+The website should not tell her that she is special in a hundred different ways.
+It should show her that someone actually notices the little things.
+Make the experience playful enough that she keeps exploring, personal enough that she recognises herself, and sincere enough that she remembers it.
+The final feeling should be:
+"I didn't expect this. 😭"
+And then, perhaps:
+"How does he even remember all these things?"
+FINAL INSTRUCTION
+Start building immediately.
+Do not ask for additional information.
+Do not stop at a concept or prototype.
+Do not produce a generic landing page.
+Do not include the previously sent letter.
+Build the complete interactive website, execute the iterative refinement protocol, test it thoroughly, and deliver the finished application ready for deployment.
+ANOTHER CHAPTER WE DIDN'T PLAN.
+2027 — LET'S SEE WHAT WE CREATE.
+Made with love, by Rishu.

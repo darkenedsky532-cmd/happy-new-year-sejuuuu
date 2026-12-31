@@ -1,0 +1,207 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", "Nunito", ui-rounded, sans-serif;
+  --font-sans: "Nunito", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hand: "Caveat", cursive;
+
+  --color-cream: #fbf6ec;
+  --color-beige: #f2e8d6;
+  --color-paper: #fffdf8;
+  --color-cocoa: #423128;
+  --color-cocoa-soft: #755d50;
+  --color-butter: #fae7a5;
+  --color-pink: #f1cdd0;
+  --color-peach: #f6d6bb;
+  --color-lavender: #ded5ee;
+  --color-sage: #d4e3cc;
+  --color-caramel: #9a6340;
+}
+
+@layer base {
+  html {
+    background-color: #fbf6ec;
+    color: #423128;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    min-height: 100dvh;
+    overflow-x: clip;
+    background-color: #fbf6ec;
+    color: #423128;
+  }
+
+  button,
+  a,
+  input,
+  textarea {
+    &:focus-visible {
+      outline: 2.5px dashed #9a6340;
+      outline-offset: 3px;
+    }
+  }
+}
+
+/* Warm subtle paper fiber speckles (zero SVG feTurbulence filter for crisp mobile & compositor perf) */
+.paper-grain {
+  background-image:
+    radial-gradient(rgba(154, 99, 64, 0.035) 1px, transparent 1px),
+    radial-gradient(rgba(117, 93, 80, 0.025) 1px, transparent 1px);
+  background-size: 26px 26px, 37px 37px;
+  background-position: 0 0, 13px 17px;
+}
+
+/* Soft dot-grid diary background */
+.dot-grid {
+  background-image: radial-gradient(rgba(117, 93, 80, 0.14) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Gentle lined notebook paper with explicit warm cream base */
+.lined-paper {
+  background-color: #fffdf8;
+  background-image: linear-gradient(to bottom, transparent 31px, rgba(154, 99, 64, 0.085) 31px, rgba(154, 99, 64, 0.085) 32px);
+  background-size: 100% 32px;
+}
+
+/* Soft scrapbook paper card shadow */
+.paper-shadow {
+  box-shadow:
+    0 2px 6px rgba(90, 62, 43, 0.06),
+    0 10px 24px -10px rgba(90, 62, 43, 0.13);
+}
+
+.paper-shadow-sm {
+  box-shadow:
+    0 1px 3px rgba(90, 62, 43, 0.06),
+    0 6px 14px -6px rgba(90, 62, 43, 0.11);
+}
+
+/* Washi tape translucent striped pattern */
+.washi-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 5px,
+    rgba(255, 253, 248, 0.38) 5px,
+    rgba(255, 253, 248, 0.38) 9px
+  );
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-hand {
+  font-family: var(--font-hand);
+}
+
+/* Keep utility class name compatible while giving it warm diary styling */
+.font-mono-tag {
+  font-family: var(--font-hand);
+  font-size: 1.05em;
+  letter-spacing: 0.01em;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+/* Gentle fairy-light twinkle (opacity only) */
+@keyframes fairy-glow {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-twinkle {
+  animation: fairy-glow var(--twinkle-dur, 4.2s) ease-in-out infinite;
+  animation-delay: var(--twinkle-delay, 0s);
+}
+
+/* Slow cozy bob */
+@keyframes gentle-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 5.2s ease-in-out infinite;
+}
+
+/* Adorable subtle wiggle on hover/touch */
+@keyframes soft-wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-4deg);
+  }
+  75% {
+    transform: rotate(4deg);
+  }
+}
+
+.hover-wiggle:hover {
+  animation: soft-wiggle 0.45s ease-in-out;
+}
+
+/* Cassette reel spin */
+@keyframes reel-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-reel-spin {
+  animation: reel-spin 3.2s linear infinite;
+}
+
+/* Warm subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(117, 93, 80, 0.22);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(117, 93, 80, 0.36);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-twinkle,
+  .animate-gentle-float,
+  .animate-reel-spin,
+  .hover-wiggle:hover {
+    animation: none !important;
+  }
+}
