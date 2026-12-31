@@ -1,5 +1,5 @@
 // Custom Web Audio synthesizer melodies & evolving cosmic ambient soundscapes.
-// Strictly off until the user enables sound. Zero autoplay, zero external audio files.
+// On by default (unlocked cleanly on first user gesture when autoplay is paused). Zero external audio files.
 
 import {
   CASSETTE_PHRASE_MIDI,
@@ -37,6 +37,7 @@ let cassetteTimer: number | null = null;
 let activeChapter: ChapterId = 'arrival';
 let currentScaleIndex = 2;
 let soundActive = false;
+let pendingEntryMotif = false;
 
 function getContext(): AudioContext | null {
   if (typeof window === 'undefined') return null;
@@ -46,6 +47,13 @@ function getContext(): AudioContext | null {
       (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
     if (!AudioContextClass) return null;
     audioCtx = new AudioContextClass();
+    audioCtx.addEventListener('statechange', () => {
+      if (audioCtx?.state === 'running' && soundActive && pendingEntryMotif) {
+        pendingEntryMotif = false;
+        applySoundscapeForChapter(activeChapter, true);
+        scheduleNextMelodyNote();
+      }
+    });
   }
   if (audioCtx.state === 'suspended') {
     audioCtx.resume().catch(() => {});
@@ -334,14 +342,21 @@ function applySoundscapeForChapter(chapter: ChapterId, playMotif: boolean): void
 
 /**
  * Sync the continuous cosmic ambient soundscape & melodic generator with app state.
+ * Pass `fromGesture: true` from click/key handlers so AudioContext is only created
+ * after a user gesture (avoiding browser autoplay console warnings).
  */
-export function syncAmbientSoundscape(enabled: boolean, chapter: ChapterId): void {
+export function syncAmbientSoundscape(
+  enabled: boolean,
+  chapter: ChapterId,
+  fromGesture = false,
+): void {
   const chapterChanged = chapter !== activeChapter;
   const wasActive = soundActive;
   activeChapter = chapter;
   soundActive = enabled;
 
   if (!enabled) {
+    pendingEntryMotif = false;
     clearMelodyTimer();
     stopCassetteMelody();
     if (graph && audioCtx) {
@@ -352,14 +367,31 @@ export function syncAmbientSoundscape(enabled: boolean, chapter: ChapterId): voi
     return;
   }
 
+  // Wait for first user gesture before creating the AudioContext
+  if (!audioCtx && !fromGesture) {
+    pendingEntryMotif = true;
+    return;
+  }
+
   const ctx = getContext();
   if (!ctx) return;
+  const hadGraph = Boolean(graph);
   const g = ensureAmbientGraph(ctx);
   const now = ctx.currentTime;
   g.masterGain.gain.setTargetAtTime(0.92, now, 0.35);
 
-  if (!wasActive || chapterChanged) {
-    applySoundscapeForChapter(chapter, !wasActive || chapterChanged);
+  const shouldPlayMotif = !hadGraph || !wasActive || chapterChanged || pendingEntryMotif;
+  if (ctx.state === 'suspended') {
+    pendingEntryMotif = true;
+    if (!hadGraph || !wasActive || chapterChanged) {
+      applySoundscapeForChapter(chapter, false);
+    }
+    return;
+  }
+
+  if (shouldPlayMotif) {
+    pendingEntryMotif = false;
+    applySoundscapeForChapter(chapter, true);
     scheduleNextMelodyNote();
   }
 }

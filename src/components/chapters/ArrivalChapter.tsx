@@ -22,6 +22,7 @@ export function ArrivalChapter({ state, onEnter, onToggleSound }: ArrivalChapter
         type="button"
         onClick={onToggleSound}
         aria-label={state.soundEnabled ? 'Mute audio' : 'Enable audio'}
+        aria-pressed={state.soundEnabled}
         title={state.soundEnabled ? 'Mute gentle audio' : 'Play cozy music & melodies'}
         className={`fixed right-4 top-4 z-20 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border transition-all hover:scale-105 active:scale-95 ${
           state.soundEnabled

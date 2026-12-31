@@ -94,7 +94,7 @@ export function createInitialState(): UniverseState {
     hubStarFound: false,
     secretUnlocked: false,
     secretVisited: false,
-    soundEnabled: false,
+    soundEnabled: true,
   };
 }
 
@@ -330,7 +330,7 @@ export function loadUniverseState(raw: string | null): UniverseState {
       hubStarFound: Boolean(parsed.hubStarFound),
       secretUnlocked: Boolean(parsed.secretUnlocked),
       secretVisited: Boolean(parsed.secretVisited),
-      soundEnabled: Boolean(parsed.soundEnabled),
+      soundEnabled: typeof parsed.soundEnabled === 'boolean' ? parsed.soundEnabled : true,
     };
     return withDerivedFlags(merged);
   } catch {

@@ -27,6 +27,7 @@ test('initial state starts clean and locked', () => {
   assert.equal(getHiddenClueCount(s), 0);
   assert.equal(getKeepsakeCount(s), 0);
   assert.equal(s.secretUnlocked, false);
+  assert.equal(s.soundEnabled, true);
 });
 
 test('opening suitcase and visiting two other chapters unlocks suitcase return bonus', () => {
@@ -132,4 +133,8 @@ test('loadUniverseState handles corrupted, partial, or empty JSON safely', () =>
   assert.equal(restored.maxLetterStretch, 12);
   assert.equal(restored.lastMessageChoice, 'sticker');
   assert.equal(restored.futureNote, 'more chai and chaos');
+  assert.equal(restored.soundEnabled, true);
+
+  const muted = loadUniverseState(JSON.stringify({ soundEnabled: false }));
+  assert.equal(muted.soundEnabled, false);
 });

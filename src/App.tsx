@@ -95,11 +95,11 @@ export default function App() {
     syncAmbientSoundscape(state.soundEnabled, chapter);
   }, [state.soundEnabled, chapter]);
 
-  // If audio was saved ON across reloads, unlock gently on the first user gesture
+  // Sound is ON by default; unlock AudioContext cleanly on the first user gesture
   useEffect(() => {
     if (!state.soundEnabled) return;
     const unlock = () => {
-      syncAmbientSoundscape(true, chapter);
+      syncAmbientSoundscape(true, chapter, true);
     };
     window.addEventListener('pointerdown', unlock, { once: true });
     window.addEventListener('keydown', unlock, { once: true });
@@ -210,7 +210,7 @@ export default function App() {
 
   const handleToggleSound = () => {
     const next = !state.soundEnabled;
-    syncAmbientSoundscape(next, chapter);
+    syncAmbientSoundscape(next, chapter, true);
     if (!next) {
       stopCassetteMelody();
     }
@@ -218,7 +218,6 @@ export default function App() {
   };
 
   const handleConfirmReset = () => {
-    syncAmbientSoundscape(false, 'arrival');
     stopCassetteMelody();
     clearUniverseStateFromStorage();
     setState(createInitialState());
